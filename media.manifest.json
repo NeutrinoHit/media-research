@@ -5,6 +5,26 @@
  "budget_bytes": 900000000,
  "media": [
   {
+   "id": "baikal5d-screens",
+   "variant": "film-ru",
+   "version": 1,
+   "file": "baikal5d-screens/film-ru-v1.mp4",
+   "asset": "baikal5d-screens--film-ru--v1.mp4",
+   "release": "baikal5d-screens",
+   "url": "https://github.com/NeutrinoHit/media-research/releases/download/baikal5d-screens/baikal5d-screens--film-ru--v1.mp4",
+   "sha256": "eb7a380931d4981118f187772f89e8712539c1303fa552537c07475db60fc53e",
+   "bytes": 400982,
+   "duration_s": 17.0,
+   "width": 1280,
+   "height": 720,
+   "audio": false,
+   "title": {
+    "ru": "Экраны прибора BAIKAL-5D: рассеянный свет и сигнал приёмника",
+    "en": "Screens of the BAIKAL-5D instrument: scattered light and the signal of the receiver"
+   },
+   "credit": "Расчёт и визуализация: DN. Данные: Е. В. Рябов."
+  },
+  {
    "id": "dn-theses",
    "variant": "candidate",
    "version": 1,
