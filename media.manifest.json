@@ -59,6 +59,25 @@
    "sha256": "89c6eb5f84c17cb449714919e70e7b48c07288cd4e78a008ced94a1d73b8bd34",
    "bytes": 20059678,
    "type": "pdf"
+  },
+  {
+   "id": "optical-module-turning",
+   "variant": "film-ru",
+   "version": 1,
+   "file": "optical-module-turning/film-ru-v1.mp4",
+   "asset": "optical-module-turning--film-ru--v1.mp4",
+   "release": "optical-module-turning",
+   "url": "https://github.com/NeutrinoHit/media-research/releases/download/optical-module-turning/optical-module-turning--film-ru--v1.mp4",
+   "sha256": "5e552d0f51bf98ed54d52371bc61760993cc790b571d2ed6ff031cd7df2221de",
+   "bytes": 229715,
+   "duration_s": 11.6,
+   "width": 1280,
+   "height": 540,
+   "audio": false,
+   "title": {
+    "ru": "Поворот ФЭУ в параллельном пучке",
+    "en": "A photomultiplier turned in a parallel beam"
+   }
   }
  ]
 }
